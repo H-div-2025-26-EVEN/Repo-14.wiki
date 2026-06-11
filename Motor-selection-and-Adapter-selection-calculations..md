@@ -14,18 +14,18 @@ A 60 RPM DC geared motor was selected for the paper folding machine. The motor p
 
 ---
 
-## Pulley Selection
+## GT2 Pulley Selection
 
-A pulley drive system was selected to transmit power from the motor to the paper feeding rollers. The pulley mechanism enables smooth transfer of motion and helps maintain uniform roller rotation during the paper folding process. The selected pulley system ensures reliable operation and efficient power transmission.
+A GT2 pulley system was selected to transmit power from the motor to the paper feeding rollers. The GT2 pulley provides positive motion transmission with minimal slipping, ensuring accurate and synchronized rotation of the rollers. The selected pulley system improves the reliability and efficiency of the paper folding machine.
 
-### Pulley Specifications
+### GT2 Pulley Specifications
 
 | Parameter | Value |
 |-----------|--------|
-| Pulley Type | Belt Drive Pulley |
-| Material | Nylon |
-| Drive Medium | Rubber Belt |
-| Function | Motion Transmission |
+| Pulley Type | GT2 Timing Pulley |
+| Material | Aluminum |
+| Belt Type | GT2 Timing Belt |
+| Function | Power Transmission to Rollers |
 
 ---
 
@@ -43,4 +43,4 @@ A 12 V DC power adapter was selected to provide the required power supply to the
 
 ---
 
-The selected 12 V DC adapter is compatible with the 60 RPM DC geared motor and provides the required power for efficient operation of the paper folding machine.
+The selected 12 V DC adapter is compatible with the 60 RPM DC geared motor and provides the required power for efficient operation of the paper folding machine. The GT2 pulley system ensures smooth and accurate transmission of motion between the motor and rollers.
